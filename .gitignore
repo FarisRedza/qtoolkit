@@ -219,8 +219,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-# Dev containers
-devcontainer-lock.json
-
 # CI
 .act-artifacts/
