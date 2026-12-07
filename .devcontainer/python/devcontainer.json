@@ -1,8 +1,7 @@
 {
 	"name": "Python 3",
-	"image": "mcr.microsoft.com/devcontainers/python:3-3.14-trixie",
+	"image": "mcr.microsoft.com/devcontainers/python:3-3.15-trixie",
 	"features": {
-		"ghcr.io/devcontainers-extra/features/nox:2": {},
 		"ghcr.io/devcontainers-extra/features/uv:1": {},
 		"ghcr.io/devcontainers-extra/features/act:1": {}
 	},
@@ -20,9 +19,10 @@
 		"vscode": {
 			"extensions": [
 				"ritwickdey.LiveServer",
-				"tamasfe.even-better-toml"
+				"tamasfe.even-better-toml",
+				"mechatroner.rainbow-csv"
 			]
 		}
 	},
-	"postCreateCommand": "pip install -e .[dev,doc]"
+	"postCreateCommand": "pip install -e .[all]"
 }
