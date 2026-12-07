@@ -34,14 +34,23 @@ dependencies = [
     'scipy>=1.13.0'
 ]
 [project.optional-dependencies]
-dev = [
+tests = [
     'pytest>=5.1.0',
     'pytest-cov>=7.0.0',
-    'vermin>=0.2.2'
+]
+dev = [
+    'qtoolkit[tests]',
+    'nox>=2026.4.10',
+    'pyright>=1.1.0',
+    'vermin>=0.2.2',
 ]
 doc = [
     'sphinx>=7.0.0',
-    'piccolo-theme>=0.24.0'
+    'piccolo-theme>=0.24.0',
+]
+all = [
+    'qtoolkit[dev]',
+    'qtoolkit[doc]',
 ]
 
 [project.urls]
