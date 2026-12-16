@@ -1,0 +1,42 @@
+# Power: mW; pair brightness: pairs/s/mW.
+# Times: seconds; jitter: FWHM; dark count rates: cps.
+# Efficiencies: fractions; null detector means unmonitored.
+source:
+  pump_power: 1.0
+  pair_brightness: 1000000.0
+  density_matrix: null
+signal:
+  optical_transmission: 1.0
+  coupling_efficiency: 0.8
+  analyser_transmission: 0.9
+  bb84_stage:
+    beam_splitter: false
+    polarising_beam_splitter: false
+    detector_tt:
+      efficiency: 0.6
+      dark_count_rate: 50.0
+      jitter: 3.5e-10
+      dead_time: 3.0e-08
+    detector_tr: null
+    detector_rt: null
+    detector_rr: null
+idler:
+  optical_transmission: 1.0
+  coupling_efficiency: 0.8
+  analyser_transmission: 0.9
+  bb84_stage:
+    beam_splitter: false
+    polarising_beam_splitter: false
+    detector_tt:
+      efficiency: 0.8
+      dark_count_rate: 100.0
+      jitter: 5.0e-11
+      dead_time: 2.5e-08
+    detector_tr: null
+    detector_rt: null
+    detector_rr: null
+timetagger:
+  resolution: 1.0e-12
+  jitter: 6.0e-12
+  coincidence_window: 1.0e-09
+  duration: 30.0

@@ -1,0 +1,73 @@
+# Reference: paper_eps; 20 cm pump lens, 33 um pump waist.
+# Type-0 5% MgO PPLN, 20 mm, 7.15 um poling, 84 C.
+# Pump 523.5 nm; signal 785 nm; idler 1572 nm.
+# Collection waists 65/90 um. Power in mW; times in seconds.
+# Calibration targets at 1 mW: measured C=223000 cps, symmetric heralding=0.193.
+# Assumed equal aggregate measured singles; 1 ns window and 30 s duration.
+# Pair brightness and coupling efficiencies are fitted effective parameters.
+# Coupling includes all unknown pre-detector losses; unity transmissions
+# are bookkeeping placeholders, not measured lossless optics.
+# Detector parameters nominal; paper benchmark power not specified.
+source:
+  pump_power: 1.0
+  pair_brightness: 6014434.879601155
+  density_matrix: null
+signal:
+  optical_transmission: 1.0
+  coupling_efficiency: 0.3229278873773188
+  analyser_transmission: 1.0
+  bb84_stage:
+    beam_splitter: true
+    polarising_beam_splitter: true
+    detector_tt:
+      efficiency: 0.6
+      dark_count_rate: 50.0
+      jitter: 3.5e-10
+      dead_time: 3.0e-08
+    detector_tr:
+      efficiency: 0.6
+      dark_count_rate: 50.0
+      jitter: 3.5e-10
+      dead_time: 3.0e-08
+    detector_rt:
+      efficiency: 0.6
+      dark_count_rate: 50.0
+      jitter: 3.5e-10
+      dead_time: 3.0e-08
+    detector_rr:
+      efficiency: 0.6
+      dark_count_rate: 50.0
+      jitter: 3.5e-10
+      dead_time: 3.0e-08
+idler:
+  optical_transmission: 1.0
+  coupling_efficiency: 0.24180145537685765
+  analyser_transmission: 1.0
+  bb84_stage:
+    beam_splitter: true
+    polarising_beam_splitter: true
+    detector_tt:
+      efficiency: 0.8
+      dark_count_rate: 100.0
+      jitter: 5.0e-11
+      dead_time: 2.5e-08
+    detector_tr:
+      efficiency: 0.8
+      dark_count_rate: 100.0
+      jitter: 5.0e-11
+      dead_time: 2.5e-08
+    detector_rt:
+      efficiency: 0.8
+      dark_count_rate: 100.0
+      jitter: 5.0e-11
+      dead_time: 2.5e-08
+    detector_rr:
+      efficiency: 0.8
+      dark_count_rate: 100.0
+      jitter: 5.0e-11
+      dead_time: 2.5e-08
+timetagger:
+  resolution: 1.0e-12
+  jitter: 6.0e-12
+  coincidence_window: 1.0e-09
+  duration: 30.0
