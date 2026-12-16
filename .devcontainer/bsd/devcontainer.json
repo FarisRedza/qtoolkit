@@ -1,0 +1,49 @@
+// For format details, see https://aka.ms/devcontainer.json. For config options, see the
+// README at: https://github.com/devcontainers/templates/tree/main/src/debian
+{
+	"name": "BSD",
+	// Or use a Dockerfile or Docker Compose file. More info: https://containers.dev/guide/dockerfile
+	"image": "mcr.microsoft.com/devcontainers/base:trixie",
+
+	// Features to add to the dev container. More info: https://containers.dev/features.
+	"features": {
+		"ghcr.io/devcontainers-extra/features/apt-packages:1": {
+			"packages": [
+				"python3-venv",
+				"meson",
+				"ninja-build",
+				"flex",
+				"byacc",
+				"autoconf",
+				"libbsd-dev",
+				"libacl1-dev",
+				"libedit-dev",
+				"libbz2-dev",
+				"liblzma-dev",
+				"clang"
+			]
+		}
+	},
+
+	// Use 'forwardPorts' to make a list of ports inside the container available locally.
+	// "forwardPorts": [],
+
+	// Configure tool-specific properties.
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"ms-python.python"
+			]
+		}
+	},
+
+	// Uncomment to connect as root instead. More info: https://aka.ms/dev-containers-non-root.
+	// "remoteUser": "root"
+
+	"postCreateCommand": "./.devcontainer/bsd/setup.sh",
+	"remoteEnv": {
+		"PATH": "/opt/bsd/bin:/opt/bsd/sbin:${containerEnv:PATH}",
+		"CC": "clang",
+		"CXX": "clang++"
+	}
+}
