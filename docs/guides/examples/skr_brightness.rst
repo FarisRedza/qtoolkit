@@ -12,11 +12,11 @@ over a range of source brightnesses.
 The resulting plot illustrates the trade-off between increasing the photon=pair
 generation rate and the increase in accidental coincidences at high brightness.
 
-.. image:: ../../../examples/skr_brightness.png
+.. image:: ../../../examples/skr_brightness/skr_brightness.png
    :alt: Secure key rate as a function of source brightness
    :align: center
    :width: 80%
 
-.. literalinclude:: ../../../examples/skr_brightness.py
+.. literalinclude:: ../../../examples/skr_brightness/skr_brightness.py
    :language: python
    :linenos:

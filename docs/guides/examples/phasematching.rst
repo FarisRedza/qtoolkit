@@ -1,7 +1,7 @@
 Phasematching
 ======================
 
-.. literalinclude:: ../../../examples/phasematching.py
+.. literalinclude:: ../../../examples/phasematching/phasematching.py
    :language: python
    :linenos:
-   :caption: examples/phasematching.py
+   :caption: examples/phasematching/phasematching.py
