@@ -31,9 +31,12 @@ classifiers = [
 dependencies = [
     'numpy>=2.0.0',
     'numba>=0.60.0',
-    'scipy>=1.13.0'
+    'scipy>=1.13.0',
 ]
 [project.optional-dependencies]
+plotting = [
+    'matplotlib>=3.9.0',
+]
 tests = [
     'pytest>=5.1.0',
     'pytest-cov>=7.0.0',
@@ -48,16 +51,16 @@ doc = [
     'sphinx>=7.0.0',
     'piccolo-theme>=0.24.0',
 ]
-all = [
-    'qtoolkit[dev]',
-    'qtoolkit[doc]',
-]
+all = ['qtoolkit[plotting,doc,dev]']
 
 [project.urls]
 Homepage = 'https://github.com/FarisRedza/qtoolkit'
 Documentation = 'https://qtoolkit.readthedocs.io/en/latest/'
 Repository = 'https://github.com/FarisRedza/qtoolkit.git'
 Issues = 'https://github.com/FarisRedza/qtoolkit/issues'
+
+[projects.scripts]
+model-source = 'qtoolkit._source_model.source:main'
 
 [tool.pytest.ini_options]
 addopts = [
