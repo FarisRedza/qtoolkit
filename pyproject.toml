@@ -60,9 +60,6 @@ Documentation = 'https://qtoolkit.readthedocs.io/en/latest/'
 Repository = 'https://github.com/FarisRedza/qtoolkit.git'
 Issues = 'https://github.com/FarisRedza/qtoolkit/issues'
 
-[projects.scripts]
-model-source = 'qtoolkit._source_model.source:main'
-
 [tool.pytest.ini_options]
 addopts = [
     '--cov=qtoolkit',
